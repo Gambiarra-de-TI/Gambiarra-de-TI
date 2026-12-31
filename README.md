@@ -1,6 +1,6 @@
 <div align="center">
 
-  # <img src="nome-da-imagem.jpg" width="180" />
+  <img src="logo.jpg" alt="Gambiarra de TI" width="200" />
 
   **Laboratório aberto de estudos em tecnologia.**  
   *Do terminal ao ferro de solda — documentando o processo real, um bug de cada vez.*
