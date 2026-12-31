@@ -7,11 +7,8 @@
 
   <br/>
 
-  <a href="https://instagram.com/gambiarradeti">
-   
-  </a>
-  <a href="https://github.com/Gambiarra-de-TI">
-
+ <a href="https://instagram.com/gambiarradeti">
+    <img src="https://img.shields.io/badge/Instagram-gambiarradeti-FF7A00?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 
 </div>
