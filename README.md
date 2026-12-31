@@ -1,6 +1,6 @@
 <div align="center">
 
-  # ⚡ Gambiarra de TI
+  # <img src="nome-da-imagem.jpg" width="180" />
 
   **Laboratório aberto de estudos em tecnologia.**  
   *Do terminal ao ferro de solda — documentando o processo real, um bug de cada vez.*
