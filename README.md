@@ -8,10 +8,10 @@
   <br/>
 
   <a href="https://instagram.com/gambiarradeti">
-    <img src="https://img.shields.io/badge/Instagram-gambiarradeti-FF7A00?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+   
   </a>
   <a href="https://github.com/Gambiarra-de-TI">
-    <img src="https://img.shields.io/badge/GitHub-Gambiarra--de--TI-00E5FF?style=for-the-badge&logo=github&logoColor=0D1117" alt="GitHub">
+
   </a>
 
 </div>
